@@ -75,6 +75,7 @@ public class RemoteCallable extends MasterToSlaveCallable<RemoteResult, IOExcept
 
       if (this.config.isUseJira()) {
         gitChangelogApiBuilder //
+            .withUseIntegrations(true)
             .withJiraEnabled(true)
             .withJiraServer(this.config.getJiraServer()) //
             .withJiraIssuePattern(this.config.getJiraIssuePattern()) //
@@ -86,6 +87,7 @@ public class RemoteCallable extends MasterToSlaveCallable<RemoteResult, IOExcept
 
       if (this.config.isUseGitHub()) {
         gitChangelogApiBuilder //
+            .withUseIntegrations(true)
             .withGitHubEnabled(true)
             .withGitHubApi(this.config.getGitHubApi()) //
             .withGitHubIssuePattern(this.config.getGitHubIssuePattern()) //
@@ -94,6 +96,7 @@ public class RemoteCallable extends MasterToSlaveCallable<RemoteResult, IOExcept
 
       if (this.config.isUseGitLab()) {
         gitChangelogApiBuilder //
+            .withUseIntegrations(true)
             .withGitLabEnabled(true)
             .withGitLabServer(this.config.getGitLabServer()) //
             .withGitLabProjectName(this.config.getGitLabProjectName()) //
@@ -102,6 +105,7 @@ public class RemoteCallable extends MasterToSlaveCallable<RemoteResult, IOExcept
 
       if (this.config.isUseRedmine()) {
         gitChangelogApiBuilder //
+            .withUseIntegrations(true)
             .withRedmineEnabled(true)
             .withRedmineServer(this.config.getRedmineServer()) //
             .withRedmineIssuePattern(this.config.getRedmineIssuePattern()) //
