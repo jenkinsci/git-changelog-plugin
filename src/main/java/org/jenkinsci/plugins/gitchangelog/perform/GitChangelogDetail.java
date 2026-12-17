@@ -10,8 +10,8 @@ import org.kohsuke.accmod.Restricted;
 import org.kohsuke.accmod.restrictions.NoExternalUse;
 
 /**
- * The changelog of a build in the details of the new build page, opening it in a dialog. The classic
- * build page shows it in the {@code summary.jelly} of {@link GitChangelogSummaryDecorator}.
+ * The changelog of a build in the details of the new build page, opening it in a dialog. The
+ * classic build page shows it in the {@code summary.jelly} of {@link GitChangelogSummaryDecorator}.
  */
 @Restricted(NoExternalUse.class)
 public class GitChangelogDetail extends Detail {
