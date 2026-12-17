@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core" xmlns:l="/lib/layout">
+  <l:dialog title="${it.displayName}">
+    <div>
+      <j:out value="${it.text}"/>
+    </div>
+  </l:dialog>
+  <button type="button" class="jenkins-details__item" data-type="dialog-opener" data-dialog-id="${dialogId}">
+    <div class="jenkins-details__item__icon">
+      <l:icon src="${it.iconClassName}"/>
+    </div>
+    <span>${it.displayName}</span>
+  </button>
+</j:jelly>

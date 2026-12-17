@@ -1,9 +1,9 @@
 package org.jenkinsci.plugins.gitchangelog.steps;
 
+import edu.umd.cs.findbugs.annotations.NonNull;
 import hudson.model.TaskListener;
 import java.util.Collections;
 import java.util.Set;
-import javax.annotation.Nonnull;
 import org.jenkinsci.plugins.workflow.steps.StepDescriptor;
 
 public class GitChangelogStepDescriptor extends StepDescriptor {
@@ -22,7 +22,7 @@ public class GitChangelogStepDescriptor extends StepDescriptor {
   }
 
   @Override
-  @Nonnull
+  @NonNull
   public String getDisplayName() {
     return displayName;
   }
